@@ -1,0 +1,4 @@
+control,reference,prediction_mismatches,max_abs_state_difference
+control71_centralized_s42,results/pre_pi_research_v1/phase03/ref_centralized_s42,0,0.0
+control71_local_c1_s42,results/pre_pi_research_v1/phase01/ref_local_c1_s42,0,0.0
+control71_flower_s42,results/pre_pi_research_v1/phase03/ref_flower_s42,0,0.0

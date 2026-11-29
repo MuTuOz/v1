@@ -1,0 +1,1154 @@
+{
+  "checks": [
+    {
+      "check": "app_copy_hash_equal",
+      "passed": true
+    },
+    {
+      "check": "contract_63_features_schema_order",
+      "passed": true
+    },
+    {
+      "check": "contract_dropped_exact_8",
+      "passed": true
+    },
+    {
+      "check": "input_hashes_unchanged",
+      "passed": true
+    },
+    {
+      "check": "expected_run_count",
+      "passed": true,
+      "runs": 24
+    },
+    {
+      "check": "control71_centralized_s42:hashes",
+      "passed": true
+    },
+    {
+      "check": "control71_centralized_s42:checkpoint_schema",
+      "passed": true,
+      "inputs": 71
+    },
+    {
+      "check": "control71_centralized_s42:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "control71_centralized_s42:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "control71_centralized_s42:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "control71_centralized_s42:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "control71_centralized_s42:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "control71_centralized_s42:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "control71_centralized_s42:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "control71_centralized_s42:epochs_15",
+      "passed": true,
+      "examples_seen": 336750
+    },
+    {
+      "check": "control71_flower_s42:hashes",
+      "passed": true
+    },
+    {
+      "check": "control71_flower_s42:checkpoint_schema",
+      "passed": true,
+      "inputs": 71
+    },
+    {
+      "check": "control71_flower_s42:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "control71_flower_s42:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "control71_flower_s42:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "control71_flower_s42:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "control71_flower_s42:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "control71_flower_s42:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "control71_flower_s42:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "control71_flower_s42:fedavg_rounds_updates_weights",
+      "passed": true,
+      "max_aggregation_error": 6.855596146326803e-08,
+      "examples_seen": 336750
+    },
+    {
+      "check": "control71_local_c1_s42:hashes",
+      "passed": true
+    },
+    {
+      "check": "control71_local_c1_s42:checkpoint_schema",
+      "passed": true,
+      "inputs": 71
+    },
+    {
+      "check": "control71_local_c1_s42:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "control71_local_c1_s42:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "control71_local_c1_s42:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "control71_local_c1_s42:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "control71_local_c1_s42:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "control71_local_c1_s42:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "control71_local_c1_s42:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "control71_local_c1_s42:epochs_15",
+      "passed": true,
+      "examples_seen": 66450
+    },
+    {
+      "check": "net63_centralized_s42:hashes",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s42:checkpoint_schema",
+      "passed": true,
+      "inputs": 63
+    },
+    {
+      "check": "net63_centralized_s42:features_are_63",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s42:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s42:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s42:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s42:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s42:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "net63_centralized_s42:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s42:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s42:epochs_15",
+      "passed": true,
+      "examples_seen": 336750
+    },
+    {
+      "check": "net63_centralized_s52:hashes",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s52:checkpoint_schema",
+      "passed": true,
+      "inputs": 63
+    },
+    {
+      "check": "net63_centralized_s52:features_are_63",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s52:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s52:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s52:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s52:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s52:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "net63_centralized_s52:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s52:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s52:epochs_15",
+      "passed": true,
+      "examples_seen": 336750
+    },
+    {
+      "check": "net63_centralized_s62:hashes",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s62:checkpoint_schema",
+      "passed": true,
+      "inputs": 63
+    },
+    {
+      "check": "net63_centralized_s62:features_are_63",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s62:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s62:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s62:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s62:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s62:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "net63_centralized_s62:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s62:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_centralized_s62:epochs_15",
+      "passed": true,
+      "examples_seen": 336750
+    },
+    {
+      "check": "net63_flower_s42:hashes",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s42:checkpoint_schema",
+      "passed": true,
+      "inputs": 63
+    },
+    {
+      "check": "net63_flower_s42:features_are_63",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s42:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s42:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s42:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s42:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s42:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "net63_flower_s42:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s42:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s42:fedavg_rounds_updates_weights",
+      "passed": true,
+      "max_aggregation_error": 8.345977764445678e-08,
+      "examples_seen": 336750
+    },
+    {
+      "check": "net63_flower_s52:hashes",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s52:checkpoint_schema",
+      "passed": true,
+      "inputs": 63
+    },
+    {
+      "check": "net63_flower_s52:features_are_63",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s52:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s52:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s52:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s52:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s52:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "net63_flower_s52:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s52:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s52:fedavg_rounds_updates_weights",
+      "passed": true,
+      "max_aggregation_error": 7.210967267745616e-08,
+      "examples_seen": 336750
+    },
+    {
+      "check": "net63_flower_s62:hashes",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s62:checkpoint_schema",
+      "passed": true,
+      "inputs": 63
+    },
+    {
+      "check": "net63_flower_s62:features_are_63",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s62:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s62:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s62:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s62:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s62:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "net63_flower_s62:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s62:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_flower_s62:fedavg_rounds_updates_weights",
+      "passed": true,
+      "max_aggregation_error": 7.653820488506824e-08,
+      "examples_seen": 336750
+    },
+    {
+      "check": "net63_local_c1_s42:hashes",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s42:checkpoint_schema",
+      "passed": true,
+      "inputs": 63
+    },
+    {
+      "check": "net63_local_c1_s42:features_are_63",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s42:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s42:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s42:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s42:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s42:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "net63_local_c1_s42:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s42:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s42:epochs_15",
+      "passed": true,
+      "examples_seen": 66450
+    },
+    {
+      "check": "net63_local_c1_s52:hashes",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s52:checkpoint_schema",
+      "passed": true,
+      "inputs": 63
+    },
+    {
+      "check": "net63_local_c1_s52:features_are_63",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s52:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s52:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s52:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s52:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s52:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "net63_local_c1_s52:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s52:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s52:epochs_15",
+      "passed": true,
+      "examples_seen": 66450
+    },
+    {
+      "check": "net63_local_c1_s62:hashes",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s62:checkpoint_schema",
+      "passed": true,
+      "inputs": 63
+    },
+    {
+      "check": "net63_local_c1_s62:features_are_63",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s62:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s62:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s62:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s62:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s62:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "net63_local_c1_s62:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s62:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c1_s62:epochs_15",
+      "passed": true,
+      "examples_seen": 66450
+    },
+    {
+      "check": "net63_local_c2_s42:hashes",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s42:checkpoint_schema",
+      "passed": true,
+      "inputs": 63
+    },
+    {
+      "check": "net63_local_c2_s42:features_are_63",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s42:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s42:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s42:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s42:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s42:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "net63_local_c2_s42:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s42:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s42:epochs_15",
+      "passed": true,
+      "examples_seen": 93240
+    },
+    {
+      "check": "net63_local_c2_s52:hashes",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s52:checkpoint_schema",
+      "passed": true,
+      "inputs": 63
+    },
+    {
+      "check": "net63_local_c2_s52:features_are_63",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s52:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s52:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s52:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s52:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s52:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "net63_local_c2_s52:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s52:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s52:epochs_15",
+      "passed": true,
+      "examples_seen": 93240
+    },
+    {
+      "check": "net63_local_c2_s62:hashes",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s62:checkpoint_schema",
+      "passed": true,
+      "inputs": 63
+    },
+    {
+      "check": "net63_local_c2_s62:features_are_63",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s62:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s62:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s62:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s62:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s62:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "net63_local_c2_s62:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s62:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c2_s62:epochs_15",
+      "passed": true,
+      "examples_seen": 93240
+    },
+    {
+      "check": "net63_local_c3_s42:hashes",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s42:checkpoint_schema",
+      "passed": true,
+      "inputs": 63
+    },
+    {
+      "check": "net63_local_c3_s42:features_are_63",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s42:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s42:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s42:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s42:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s42:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "net63_local_c3_s42:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s42:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s42:epochs_15",
+      "passed": true,
+      "examples_seen": 43515
+    },
+    {
+      "check": "net63_local_c3_s52:hashes",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s52:checkpoint_schema",
+      "passed": true,
+      "inputs": 63
+    },
+    {
+      "check": "net63_local_c3_s52:features_are_63",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s52:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s52:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s52:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s52:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s52:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "net63_local_c3_s52:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s52:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s52:epochs_15",
+      "passed": true,
+      "examples_seen": 43515
+    },
+    {
+      "check": "net63_local_c3_s62:hashes",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s62:checkpoint_schema",
+      "passed": true,
+      "inputs": 63
+    },
+    {
+      "check": "net63_local_c3_s62:features_are_63",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s62:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s62:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s62:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s62:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s62:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "net63_local_c3_s62:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s62:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c3_s62:epochs_15",
+      "passed": true,
+      "examples_seen": 43515
+    },
+    {
+      "check": "net63_local_c4_s42:hashes",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s42:checkpoint_schema",
+      "passed": true,
+      "inputs": 63
+    },
+    {
+      "check": "net63_local_c4_s42:features_are_63",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s42:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s42:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s42:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s42:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s42:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "net63_local_c4_s42:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s42:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s42:epochs_15",
+      "passed": true,
+      "examples_seen": 76545
+    },
+    {
+      "check": "net63_local_c4_s52:hashes",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s52:checkpoint_schema",
+      "passed": true,
+      "inputs": 63
+    },
+    {
+      "check": "net63_local_c4_s52:features_are_63",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s52:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s52:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s52:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s52:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s52:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "net63_local_c4_s52:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s52:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s52:epochs_15",
+      "passed": true,
+      "examples_seen": 76545
+    },
+    {
+      "check": "net63_local_c4_s62:hashes",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s62:checkpoint_schema",
+      "passed": true,
+      "inputs": 63
+    },
+    {
+      "check": "net63_local_c4_s62:features_are_63",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s62:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s62:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s62:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s62:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s62:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "net63_local_c4_s62:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s62:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c4_s62:epochs_15",
+      "passed": true,
+      "examples_seen": 76545
+    },
+    {
+      "check": "net63_local_c5_s42:hashes",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s42:checkpoint_schema",
+      "passed": true,
+      "inputs": 63
+    },
+    {
+      "check": "net63_local_c5_s42:features_are_63",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s42:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s42:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s42:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s42:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s42:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "net63_local_c5_s42:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s42:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s42:epochs_15",
+      "passed": true,
+      "examples_seen": 57000
+    },
+    {
+      "check": "net63_local_c5_s52:hashes",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s52:checkpoint_schema",
+      "passed": true,
+      "inputs": 63
+    },
+    {
+      "check": "net63_local_c5_s52:features_are_63",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s52:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s52:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s52:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s52:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s52:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "net63_local_c5_s52:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s52:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s52:epochs_15",
+      "passed": true,
+      "examples_seen": 57000
+    },
+    {
+      "check": "net63_local_c5_s62:hashes",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s62:checkpoint_schema",
+      "passed": true,
+      "inputs": 63
+    },
+    {
+      "check": "net63_local_c5_s62:features_are_63",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s62:6486_predictions",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s62:inference_reproduced",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s62:metrics_recomputed",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s62:categories_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s62:hcm_tp_plus_fn",
+      "passed": true,
+      "tp_fn": 11782
+    },
+    {
+      "check": "net63_local_c5_s62:hcm_sample_sum",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s62:confusion_sum_6486",
+      "passed": true
+    },
+    {
+      "check": "net63_local_c5_s62:epochs_15",
+      "passed": true,
+      "examples_seen": 57000
+    },
+    {
+      "check": "protected_tests_not_referenced_by_outputs",
+      "passed": true,
+      "protected_files_present_on_disk": []
+    }
+  ],
+  "started_utc": "2026-11-29T18:49:55.634582+00:00",
+  "all_passed": true,
+  "check_count": 267,
+  "completed_utc": "2026-11-29T18:49:57.847481+00:00"
+}

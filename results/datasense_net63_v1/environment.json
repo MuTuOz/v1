@@ -1,0 +1,41 @@
+{
+  "python": "3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]",
+  "executable": "/home/mozen/seniorproject-fl-venv/bin/python",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "cpu_count": 16,
+  "git_commit": "e664f1ee772a55de1061bfa1f1cac4002fbc4a7a",
+  "git_branch": "claude/datasense-net63-v1",
+  "packages": {
+    "flwr": "1.40.0",
+    "ray": "2.55.1",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "sklearn": "1.9.1",
+    "psutil": "7.2.2"
+  },
+  "baseline71_environment": {
+    "flwr": "1.40.0",
+    "ray": "2.55.1",
+    "torch": "2.14.1+cpu",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "streamlit": "1.66.1",
+    "scapy": "2.8.0",
+    "psutil": "7.2.2",
+    "pytest": "9.1.1"
+  },
+  "note": "ray 2.55.1 was installed into this venv on 2026-11-29 for this experiment (flwr[simulation] extra); pre-install freeze kept at ~/pip_freeze_before_ray_2026-11-29.txt",
+  "source_sha256": {
+    "scripts/38_datasense_net63.py": "37904a0d65a9bd40f6f84959ea7f7845de701340421b25d66536293bece0584c",
+    "scripts/hcm_eval.py": "e4fec9316e0070e79ec0c4b8aa650773d561d9f926a70712f47819173f70d51a",
+    "pre_pi_app/researchfl/common.py": "580405e03150fc1cfb689af0fe23df644d463ce1e97ee4583a9964b9b5627393",
+    "pre_pi_app/researchfl/evaluation.py": "08fd1588aaed1cc015631f8f3aa0dddd24315da052e8e3f0fad75450694ccbde",
+    "pre_pi_app/researchfl/client_app.py": "123c03eaa8b97bd7a4bd9bdb1fbaa3ca129a8d985dd337f1fae9a50b87483435",
+    "pre_pi_app/researchfl/server_app.py": "a0c6262ca5924b881ea6aa4d55a627d559ee313f6adc830c77ac5014fb29d23e",
+    "datasense63_app/researchfl_net63/server_app.py": "101ae327a0acba62085627b271af8b4c2c8b458d06f52029ae880ce9b3e443b2",
+    "datasense63_app/pyproject.toml": "bbf441087ad848a6a11d8d05447cabd7323a4dcd4983dee0fc4b978d42d71670"
+  }
+}

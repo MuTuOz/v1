@@ -1,0 +1,34 @@
+╭────────────────── Update available ───────────────────╮
+│ A newer Flower version is available: 1.40.0 -> 1.45.0 │
+│ Upgrade: python -m pip install -U flwr                │
+╰───────────────────────────────────────────────────────╯
+[93mWARNING [0m:   Option `--insecure` was set. Starting insecure HTTP server with unencrypted communication (TLS disabled). Proceed only if you understand the risks.
+[93mWARNING [0m:   SuperNode authentication is disabled. The SuperLink will accept connections from any SuperNode.
+[92mINFO [0m:      Starting Flower SuperLink
+[92mINFO [0m:      Starting the SuperLink Runtime HTTP API on 127.0.0.1:39163.
+[92mINFO [0m:      Starting the SuperLink Control HTTP API on 127.0.0.1:39163.
+[92mINFO [0m:      Starting the SuperLink Fleet HTTP API on 127.0.0.1:39163.
+2026-11-29T18:47:50.940Z INFO [uvicorn.error] Started server process [2652]
+2026-11-29T18:47:50.941Z INFO [uvicorn.error] Waiting for application startup.
+[92mINFO [0m:      FastAPI lifespan: startup
+[92mINFO [0m:      SuperLinkLifespan: start
+2026-11-29T18:47:50.942Z INFO [uvicorn.error] Application startup complete.
+2026-11-29T18:47:50.944Z INFO [uvicorn.error] Uvicorn running on http://127.0.0.1:39163 (Press CTRL+C to quit)
+[92mINFO [0m:      ControlServicer.StartRun
+[92mINFO [0m:      Created run 14818293433336386275 in federation @none/default
+2026-11-29T18:47:51.766Z INFO [uvicorn.access] 127.0.0.1:44774 - "POST /v1/control/start-run HTTP/1.1" 200
+[92mINFO [0m:      ControlServicer.StreamLogs
+2026-11-29T18:47:51.773Z INFO [uvicorn.access] 127.0.0.1:44774 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Starting Flower SuperExec
+[92mINFO [0m:      Started task 8619859427720882541 of run 14818293433336386275
+2026-11-29T18:47:52.668Z INFO [uvicorn.access] 127.0.0.1:44786 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      Finished task 8619859427720882541 of run 14818293433336386275
+2026-11-29T18:48:11.012Z INFO [uvicorn.access] 127.0.0.1:44724 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+[92mINFO [0m:      All logs for run ID `14818293433336386275` returned
+2026-11-29T18:48:11.526Z INFO [uvicorn.error] Shutting down
+2026-11-29T18:48:11.626Z INFO [uvicorn.error] Waiting for application shutdown.
+[92mINFO [0m:      SuperLinkLifespan: stop
+[92mINFO [0m:      SuperExec terminated gracefully.
+[92mINFO [0m:      FastAPI lifespan: shutdown
+2026-11-29T18:48:11.842Z INFO [uvicorn.error] Application shutdown complete.
+2026-11-29T18:48:11.842Z INFO [uvicorn.error] Finished server process [2652]

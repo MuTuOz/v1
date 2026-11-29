@@ -1,0 +1,16 @@
+experiment_id,client_id,subset,samples,observed_subtypes,observed_families,status,exact_subtype_accuracy,subtype_macro_f1_observed,attack_only_subtype_accuracy,attack_only_subtype_macro_f1,family_accuracy,family_macro_f1_observed,attack_detection_recall,benign_false_positive_rate,attack_samples,benign_samples,hcm_f1
+net63_local_c3_s52,1,A_unseen_subtype,2192,13,6.0,evaluated,0.0,0.0,0.0,0.0,0.017335766423357664,0.007838283828382838,0.7043795620437956,,2192.0,0.0,0.26686909581646423
+net63_local_c3_s52,1,B_unseen_family,2120,11,4.0,evaluated,0.0,0.0,0.0,0.0,0.017924528301886792,0.012297734627831715,0.694811320754717,,2120.0,0.0,0.26448450901452825
+net63_local_c3_s52,1,C_unseen_subtype_known_family,72,2,2.0,evaluated,0.0,0.0,0.0,0.0,0.0,0.0,0.9861111111111112,,72.0,0.0,0.3302325581395349
+net63_local_c3_s52,2,A_unseen_subtype,1955,22,5.0,evaluated,0.0,0.0,0.0,0.0,0.019437340153452685,0.01,0.7365728900255755,,1955.0,0.0,0.27626168224299064
+net63_local_c3_s52,2,B_unseen_family,1081,20,4.0,evaluated,0.0,0.0,0.0,0.0,0.03515263644773358,0.019387755102040816,0.8279370952821462,,1081.0,0.0,0.30520117762512267
+net63_local_c3_s52,2,C_unseen_subtype_known_family,874,2,1.0,evaluated,0.0,0.0,0.0,0.0,0.0,0.0,0.6235697940503433,,874.0,0.0,0.23767989533362407
+net63_local_c3_s52,3,A_unseen_subtype,2528,25,5.0,evaluated,0.0,0.0,0.0,0.0,0.0,0.0,0.7618670886075949,,2528.0,0.0,0.2758521913491836
+net63_local_c3_s52,3,B_unseen_family,2528,25,5.0,evaluated,0.0,0.0,0.0,0.0,0.0,0.0,0.7618670886075949,,2528.0,0.0,0.2758521913491836
+net63_local_c3_s52,3,C_unseen_subtype_known_family,0,0,,unsupported_empty_subset,,,,,,,,,,,
+net63_local_c3_s52,4,A_unseen_subtype,1210,14,6.0,evaluated,0.0,0.0,0.0,0.0,0.03140495867768595,0.012833502195204323,0.7413223140495868,,1210.0,0.0,0.28188121796804344
+net63_local_c3_s52,4,B_unseen_family,1042,11,4.0,evaluated,0.0,0.0,0.0,0.0,0.036468330134357005,0.023142509135200974,0.7015355086372361,,1042.0,0.0,0.27317939609236236
+net63_local_c3_s52,4,C_unseen_subtype_known_family,168,3,2.0,evaluated,0.0,0.0,0.0,0.0,0.0,0.0,0.9880952380952381,,168.0,0.0,0.33067729083665337
+net63_local_c3_s52,5,A_unseen_subtype,1987,20,4.0,evaluated,0.0,0.0,0.0,0.0,0.019124308002013084,0.012855209742895805,0.7030699547055863,,1987.0,0.0,0.26717557251908397
+net63_local_c3_s52,5,B_unseen_family,1987,20,4.0,evaluated,0.0,0.0,0.0,0.0,0.019124308002013084,0.012855209742895805,0.7030699547055863,,1987.0,0.0,0.26717557251908397
+net63_local_c3_s52,5,C_unseen_subtype_known_family,0,0,,unsupported_empty_subset,,,,,,,,,,,

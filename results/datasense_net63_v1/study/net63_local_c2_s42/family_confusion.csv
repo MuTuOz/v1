@@ -1,0 +1,9 @@
+,benign,bruteforce,ddos,dos,malware,mitm,recon,web
+benign,3720,0,0,0,0,118,0,0
+bruteforce,69,0,0,0,0,50,1,0
+ddos,43,0,0,0,0,98,159,0
+dos,10,0,0,0,0,177,41,0
+malware,117,0,0,0,0,25,291,0
+mitm,98,0,0,0,0,161,2,0
+recon,310,0,0,0,0,10,986,0
+web,0,0,0,0,0,0,0,0

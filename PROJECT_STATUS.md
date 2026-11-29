@@ -2,6 +2,25 @@
 
 Evidence reviewed: **2026-11-26**. Latest additions (post-hoc, no new IDS training): **subtype_sensitivity_v1** (subtype × Non-IIDness × detection/mitigation analysis of all 44 saved validation_v1 prediction sets), **performance_v1** (inference latency/size and communication cost), and a **PC-server / Pi-client** helper. **Physical PC-server / Raspberry Pi 5-client Flower federation ran and passed verification on 2026-11-26** (two short runs; see [physical Pi runs](results/pi_fl_v1/PHYSICAL_PI_RUNS_2026-11-26.md)). Pre-update status: `results/subtype_sensitivity_v1/PROJECT_STATUS_before.md`; status before the Pi runs: `results/pi_fl_v1/PROJECT_STATUS_before_physical_pi_runs_2026-11-26.md`. Details in the next section.
 
+**Update 2026-11-29:** Faz 1 DataSense-63 retraining completed and verified (next section). Status before this update: `results/datasense_net63_v1/PROJECT_STATUS_before.md`.
+
+## Faz 1 — DataSense-63 retraining (datasense_net63_v1) — 2026-11-29
+
+**New verified milestone.** The 84-class local-only ×5 / centralized / Flower FedAvg models were retrained on the **63 features a live Pi pcap capture can produce**: the 71-feature schema in its original order minus `log_data-ranges_{avg,max,min,std_deviation}`, `log_data-types_count`, `log_interval-messages`, `log_messages_count` and `network_fragmentation-score`. Everything else matches the pre-Pi reference protocol: seeds 42/52/62, 63→64→32→84 (8,948 parameters), the same preprocessing, partitions and optimizer policies, and Flower 1.40 **simulation**. Evidence: [README](results/datasense_net63_v1/README.md), [feature contract](results/datasense_net63_v1/FEATURE_CONTRACT_datasense63.json), [63 vs 71 comparison](results/datasense_net63_v1/comparison/COMPARISON.md), [summary CSV](results/datasense_net63_v1/comparison/summary_63_vs_71.csv), [locally-unseen comparison](results/datasense_net63_v1/comparison/locally_unseen_summary_63_vs_71.csv), [verification, 267 checks passed](results/datasense_net63_v1/verification_20261129T184957Z.json), [reproduction control](results/datasense_net63_v1/control71/reproduction_vs_baseline71.csv), [SHA-256 manifest](results/datasense_net63_v1/ARTIFACT_MANIFEST.sha256). Code: [script 38](scripts/38_datasense_net63.py), [datasense63_app](datasense63_app/) (hash-checked copy of `pre_pi_app/researchfl`; the historical sources are unedited), [unit test](tests/test_datasense_net63.py).
+
+* A same-environment seed-42 rerun of the 71-feature centralized, local c1 and Flower references was **bitwise identical** to the saved runs (0 prediction mismatches, max state difference 0.0). The 63-vs-71 differences below therefore come from the input set, not the environment.
+* Three-seed means, 71 → 63:
+  * Centralized: exact 0.6982 → 0.6937, family accuracy 0.8500 → 0.8464, detection recall 0.7754 → 0.7824, benign FPR 0.0117 → 0.0175, formal HCM F1 0.7392 → 0.7355 (negative in all 3 seeds, |Δ|<0.01).
+  * Flower: exact 0.6472 → 0.6474, subtype macro F1 0.1263 → 0.1388, family accuracy 0.7809 → 0.7677, family macro F1 0.3879 → 0.3622, detection recall 0.7189 → 0.7064 (the three Flower family/detection metrics are negative in all 3 seeds), HCM F1 0.6640 → 0.6553.
+* Most deltas are of the order of the seed SD, so the 8 dropped inputs contributed little under this protocol. The exception is Flower transfer to client 4's known-family missing subtypes (C4, 168 rows), which fell from 0.2639 to 0.0040. Local A-subset exact accuracy stays 0 for every client, and Flower A remains positive for all clients.
+* All runs: 6,486 predictions; the five categories sum to 6,486; HCM TP+FN = 11,782; checkpoints have 63 inputs and 84 outputs; Flower has 15 rounds, 75 updates and weights n_i/22450.
+* Limitations:
+  * The model was built to be Pi-deployable, but **semantic parity between the live extractor and DataSense network features is not verified**.
+  * The 7 log features were dropped structurally (no sensor/log stream). Fragmentation-score was dropped because its formula is unknown.
+  * The testbed contract on `claude/testbed-pipeline` has the same 63-feature set in a **different order**, so live inference must reorder its columns.
+  * Coverage, episode and simulation limits below are unchanged.
+  * This phase did no Pi run, live capture or testbed HCM (Faz 2/3).
+
 ## Advisor feedback follow-up — 2026-11-26 (subtype sensitivity, performance, PC↔Pi)
 
 Advisor notes asked for: performance beyond accuracy (communication per round, inference), a sensitivity analysis of cyber-event detection by attack subtype and Non-IIDness (example tree ddos → http flood / icmp flood / icmp frag flood), why subtypes differ given non-normal distributions, from both detection and mitigation perspectives, and whether a PC-server / Pi-client federation works.

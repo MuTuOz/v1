@@ -1,0 +1,7 @@
+COMPLETE control71_centralized_s42 0.6950354609929078 0.7365923538365118
+COMPLETE control71_local_c1_s42 0.6358310206598828 0.5651850474242143
+COMPLETE control71_flower_s42 0.6378353376503237 0.6522918361811771
+                     control                                               reference  prediction_mismatches  max_abs_state_difference
+0  control71_centralized_s42  results/pre_pi_research_v1/phase03/ref_centralized_s42                      0                       0.0
+1     control71_local_c1_s42     results/pre_pi_research_v1/phase01/ref_local_c1_s42                      0                       0.0
+2       control71_flower_s42       results/pre_pi_research_v1/phase03/ref_flower_s42                      0                       0.0

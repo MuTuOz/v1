@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+[project]
+name = "seniorproject-datasense-net63"
+version = "0.1.0"
+description = "DataSense-63 (Pi-derivable feature subset) 84-class FedAvg simulation; copy of pre_pi_app/researchfl"
+requires-python = ">=3.12"
+dependencies = ["flwr[simulation]==1.40.0", "torch", "numpy", "pandas", "scikit-learn", "psutil"]
+[tool.hatch.build.targets.wheel]
+packages = ["researchfl_net63"]
+[tool.flwr.app]
+publisher = "seniorproject"
+[tool.flwr.app.components]
+serverapp = "researchfl_net63.server_app:app"
+clientapp = "researchfl_net63.client_app:app"
+[tool.flwr.app.config]
+project-root = "OVERRIDDEN_AT_RUN_TIME"
+experiment-config = "OVERRIDDEN_AT_RUN_TIME"
