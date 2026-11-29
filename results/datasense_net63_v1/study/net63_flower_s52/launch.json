@@ -1,0 +1,31 @@
+{
+  "server_command": [
+    "/home/mozen/seniorproject-fl-venv/bin/flower-superlink",
+    "--insecure",
+    "--simulation",
+    "--disable-runtime-dependency-installation",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "39163"
+  ],
+  "command": [
+    "/home/mozen/seniorproject-fl-venv/bin/flwr",
+    "run",
+    "/mnt/c/Users/murat/OneDrive/Desktop/Ders/CS401/SeniorProject/SeniorProject/without_data/v1/datasense63_app",
+    "net63",
+    "--run-config",
+    "/mnt/c/Users/murat/OneDrive/Desktop/Ders/CS401/SeniorProject/SeniorProject/without_data/v1/results/datasense_net63_v1/study/net63_flower_s52/run_config.toml",
+    "--stream"
+  ],
+  "cwd": "/mnt/c/Users/murat/OneDrive/Desktop/Ders/CS401/SeniorProject/SeniorProject/without_data/v1",
+  "flower_home": "/home/mozen/.flwr/datasense_net63_v1",
+  "loopback_only": true,
+  "label": "Flower 1.40 simulation (Ray backend), not physical deployment",
+  "app_copy_sha256": {
+    "common.py": "580405e03150fc1cfb689af0fe23df644d463ce1e97ee4583a9964b9b5627393",
+    "client_app.py": "123c03eaa8b97bd7a4bd9bdb1fbaa3ca129a8d985dd337f1fae9a50b87483435",
+    "server_app.py": "101ae327a0acba62085627b271af8b4c2c8b458d06f52029ae880ce9b3e443b2",
+    "schema.json": "515a0433d98ecbaa5a84b5912c3eb9f01a3962184addd536bdbbf784147a516c"
+  }
+}

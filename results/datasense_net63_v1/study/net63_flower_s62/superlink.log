@@ -1,0 +1,30 @@
+[93mWARNING [0m:   Option `--insecure` was set. Starting insecure HTTP server with unencrypted communication (TLS disabled). Proceed only if you understand the risks.
+[93mWARNING [0m:   SuperNode authentication is disabled. The SuperLink will accept connections from any SuperNode.
+[92mINFO [0m:      Starting Flower SuperLink
+[92mINFO [0m:      Starting the SuperLink Runtime HTTP API on 127.0.0.1:39163.
+[92mINFO [0m:      Starting the SuperLink Control HTTP API on 127.0.0.1:39163.
+[92mINFO [0m:      Starting the SuperLink Fleet HTTP API on 127.0.0.1:39163.
+2026-11-29T18:48:52.658Z INFO [uvicorn.error] Started server process [6869]
+2026-11-29T18:48:52.659Z INFO [uvicorn.error] Waiting for application startup.
+[92mINFO [0m:      FastAPI lifespan: startup
+[92mINFO [0m:      SuperLinkLifespan: start
+2026-11-29T18:48:52.661Z INFO [uvicorn.error] Application startup complete.
+2026-11-29T18:48:52.663Z INFO [uvicorn.error] Uvicorn running on http://127.0.0.1:39163 (Press CTRL+C to quit)
+[92mINFO [0m:      Starting Flower SuperExec
+[92mINFO [0m:      ControlServicer.StartRun
+[92mINFO [0m:      Created run 12145384597402784102 in federation @none/default
+2026-11-29T18:48:53.536Z INFO [uvicorn.access] 127.0.0.1:47128 - "POST /v1/control/start-run HTTP/1.1" 200
+[92mINFO [0m:      ControlServicer.StreamLogs
+2026-11-29T18:48:53.543Z INFO [uvicorn.access] 127.0.0.1:47128 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 2855702279653649091 of run 12145384597402784102
+2026-11-29T18:48:54.433Z INFO [uvicorn.access] 127.0.0.1:47144 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      Finished task 2855702279653649091 of run 12145384597402784102
+2026-11-29T18:49:13.748Z INFO [uvicorn.access] 127.0.0.1:48696 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+[92mINFO [0m:      All logs for run ID `12145384597402784102` returned
+2026-11-29T18:49:14.323Z INFO [uvicorn.error] Shutting down
+2026-11-29T18:49:14.424Z INFO [uvicorn.error] Waiting for application shutdown.
+[92mINFO [0m:      SuperLinkLifespan: stop
+[92mINFO [0m:      SuperExec terminated gracefully.
+[92mINFO [0m:      FastAPI lifespan: shutdown
+2026-11-29T18:49:14.640Z INFO [uvicorn.error] Application shutdown complete.
+2026-11-29T18:49:14.642Z INFO [uvicorn.error] Finished server process [6869]

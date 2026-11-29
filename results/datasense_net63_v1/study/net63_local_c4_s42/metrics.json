@@ -1,0 +1,40 @@
+{
+  "samples": 6486,
+  "observed_subtypes": 28,
+  "observed_families": 7,
+  "status": "evaluated",
+  "exact_subtype_accuracy": 0.6290471785383904,
+  "subtype_macro_f1_observed": 0.17257596265481406,
+  "attack_only_subtype_accuracy": 0.09290030211480363,
+  "attack_only_subtype_macro_f1": 0.14478470507178726,
+  "family_accuracy": 0.7838421214924453,
+  "family_macro_f1_observed": 0.3168160337368658,
+  "attack_detection_recall": 0.7598187311178247,
+  "benign_false_positive_rate": 0.0010422094841063053,
+  "attack_samples": 2648,
+  "benign_samples": 3838,
+  "hcm_counts": {
+    "tp": 7342,
+    "tn": 30376,
+    "fp": 3176,
+    "fn": 4440
+  },
+  "hcm_metrics": {
+    "accuracy": 0.8320024705519037,
+    "precision": 0.6980414527476707,
+    "recall": 0.6231539636734001,
+    "f1": 0.6584753363228699,
+    "specificity": 0.9053409632808774,
+    "false_positive_rate": 0.09465903671912256,
+    "false_negative_rate": 0.3768460363265999,
+    "mcc": 0.5491026233081164
+  },
+  "hcm_f1": 0.6584753363228699,
+  "hierarchical_errors": {
+    "exact_correct": 4080,
+    "correct_family_wrong_subtype": 1004,
+    "attack_predicted_benign": 636,
+    "benign_predicted_attack": 4,
+    "wrong_attack_family": 762
+  }
+}
