@@ -1,4 +1,4 @@
-"""Read-only capstone dashboard; every number comes from saved artifacts."""
+"""Read-only capstone dashboard; every number comes from saved artifacts. HARİKA; ALP EREN BURADA"""
 import json
 import os
 from pathlib import Path
